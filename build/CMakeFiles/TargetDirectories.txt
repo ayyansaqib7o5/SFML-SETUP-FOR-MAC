@@ -1,0 +1,3 @@
+/Users/ayyansaqib/Desktop/SFML SETUP/build/CMakeFiles/Sfml_setup.dir
+/Users/ayyansaqib/Desktop/SFML SETUP/build/CMakeFiles/edit_cache.dir
+/Users/ayyansaqib/Desktop/SFML SETUP/build/CMakeFiles/rebuild_cache.dir

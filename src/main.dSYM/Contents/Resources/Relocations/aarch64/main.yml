@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ayyansaqib/Desktop/SFML SETUP/src/main'
+relocations:     []
+...

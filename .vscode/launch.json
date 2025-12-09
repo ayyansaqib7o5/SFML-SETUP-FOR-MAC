@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "Launch App (Make)",
+            "type": "cppdbg",
+            "request": "launch",
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/bin/",
+            "environment": [],
+            "program": "${workspaceFolder}/bin/app",
+            "MIMode": "lldb",
+            "externalConsole": false
+        },
+        {
+            "name": "Launch App (CMake)",
+            "type": "cppdbg",
+            "request": "launch",
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/build/bin/",
+            "environment": [],
+            "program": "${workspaceFolder}/build/bin/Sfml_setup",
+            "MIMode": "lldb",
+            "externalConsole": false
+        }
+    ]
+}

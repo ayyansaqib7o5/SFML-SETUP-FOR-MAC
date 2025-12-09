@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/ayyansaqib/Desktop/SFML SETUP/build",
+  "command": "/usr/bin/clang++  -isystem /opt/homebrew/Cellar/sfml/3.0.2/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Sfml_setup.dir/src/main.cpp.o -c \"/Users/ayyansaqib/Desktop/SFML SETUP/src/main.cpp\"",
+  "file": "/Users/ayyansaqib/Desktop/SFML SETUP/src/main.cpp",
+  "output": "CMakeFiles/Sfml_setup.dir/src/main.cpp.o"
+}
+]
